@@ -1,0 +1,1 @@
+INSERT INTO users (username, email, password, role) VALUES ('pepe','pepe@test.com','$2a$10$jyiMx1JWMfV7DnTWejhp9uakWsCnrHK9O81TfRjQNZhWaOhk26oeW','ROLE_USER') ON CONFLICT DO NOTHING;
