@@ -12,3 +12,6 @@
   2.2 complete the environment variables
   2.3 go to command prompt in frontend directory and run: npm i
   2.4 Run: npm run dev
+  2.5 loggin with this admin user if u needed,
+  email: pepe@test.com, password:1234
+
